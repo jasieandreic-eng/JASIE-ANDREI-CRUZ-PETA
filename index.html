@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Bulacan</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            color: #333;
+        }
+
+        header {
+            background-color: #7fb3a2;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+            letter-spacing: 2px;
+        }
+
+        .spots {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 40px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: white;
+            width: 300px;
+            border-radius: 15px;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+            text-align: center;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+        }
+
+        .card img {
+            width: 60%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        h2 {
+            color: #5a8f7b;
+            margin-top: 15px;
+        }
+
+        p {
+            padding: 0 15px;
+            font-size: 14px;
+        }
+
+        a {
+            display: inline-block;
+            margin: 15px;
+            padding: 10px 18px;
+            background-color: #f4a261;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: background-color 0.3s;
+        }
+
+        a:hover {
+            background-color: #e76f51;
+        }
+
+        footer {
+            background-color: #7fb3a2;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Explore Bulacan Tourist Spots</h1>
+</header>
+
+<section class="spots">
+
+    <!-- Malolos Mini Forest -->
+    <div class="card">
+        <img src="http://localhost:7700/734D9ADC-8407-45AE-AC41-2512A15F137A.jpeg?b=1768454920948">
+        <h2>Malolos Mini Forest</h2>
+        <p>A peaceful green space in Malolos perfect for relaxing, walking, and enjoying nature.</p>
+       
+    </div>
+
+    <!-- Jed's Island Resort -->
+    <div class="card">
+        <img src="http://localhost:7700/AF58FD61-F3E8-4443-9AC1-E8CAA648B52A.jpeg?b=1768454460594">
+        <h2>JWU PLARIDEL</h2>
+        <p>JWU Cafe in Plaridel is an aesthetic coffee spot with cozy vibes and a photobooth—perfect for cute pics, chill hangouts, and good coffee. ☕📸
+.</p>
+       
+    </div>
+
+    <!-- Philippine Arena -->
+    <div class="card">
+        <img src="http://localhost:7700/IMG_2639.jpeg?b=1768453602130">
+        <h2>Philippine Arena</h2>
+        <p>The largest indoor arena in the world, located in Bulacan, hosting major concerts and events.</p>
+      
+    </div>
+
+</section>
+
+<footer>
+    &copy; Jasie Andrei Cruz
+</footer>
+
+</body>
+</html>
